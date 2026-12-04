@@ -2,7 +2,84 @@
   "status": "success",
   "version": "2.9 (K-Checker v2 본문 대조 · Zero-Lie)",
   "region_scope": "경기도 31개 시·군 공식 실시간 이벤트",
-  "generated_at": "2026-12-03T06:53:40",
-  "count": 0,
-  "events": []
+  "generated_at": "2026-12-04T07:47:02",
+  "count": 1,
+  "events": [
+    {
+      "status": "success",
+      "confidence_score": 95,
+      "dedup_hash": "26932785fabd78a77f76a3f2d00fbac19c5cae17e58373429245b33621409164",
+      "skip_reason": "",
+      "event_data": {
+        "title": "2026년 하반기 경기 살리기 통큰 세일",
+        "org_name": "안양시",
+        "category": "문화·체험 축제",
+        "target_region": "경기도 안양시",
+        "target_age": [
+          "ALL"
+        ],
+        "period": {
+          "start": "2026-12-03",
+          "end": "2026-12-10",
+          "active_round": "공고문 기재 일정: 2026-12-03 ~ 2026-12-10",
+          "next_round": "",
+          "total_rounds": ""
+        },
+        "rewards": [
+          {
+            "item_name": "상품권",
+            "unit_price": 20000,
+            "winners_count": 1,
+            "evidence": "내용: 참여 상권 내 지역화폐 결제 시 자동 페이백(최대 20%) ▸ 경기지역화폐 앱을 통한 즉시 환급(지류상품권 환급 제외) ▸ 1인당 1일 최대 2만 원, 기간 중 1인당 최대 6만 원 ▸ 지급된 지역화폐는 2027. 1. 31.까지 사용 ▸ 환급 금액"
+          }
+        ],
+        "source_url": "https://www.anyang.go.kr/main/selectBbsNttView.do?key=261&bbsNo=63&nttNo=465243&searchCtgry=&searchKrwd=&pageIndex=1&integrDeptCode=",
+        "apply_url": "https://www.anyang.go.kr/main/selectBbsNttView.do?key=261&bbsNo=63&nttNo=465243&searchCtgry=&searchKrwd=&pageIndex=1&integrDeptCode=",
+        "poster_image_url": "https://www.anyang.go.kr/DATA/bbs/63/20261203040402587kwNLga.png",
+        "poster_candidates": [
+          "https://www.anyang.go.kr/DATA/bbs/63/20261203040402587kwNLga.png"
+        ],
+        "abuse_prevention_rule": "K-Gift Shield 1인 1회 원칙 및 부정 참여 방지 안심 검증 적용",
+        "announcement_info": "해당 지자체 누리집 공식 발표 및 모바일 개별 안내",
+        "poster_text": "Qe\n\nC®\n\n경기도시장상권진흥원                                                              마고 I\n\nGyeonggi-do Market Revitalization Agency                                                                                                             4  경기가\n\neo) ll 열리 Tl\n   [==\n\n=] Mis\nesi LE\n\n\"연말 장보기는 알뜰하게! 지역상권은 활기차게!\"\n경기지역화폐 결제 시 최대 20% 즉시 환급\n|기간\n경기지역화폐(맵, 카드로 결제 시 지역화폐 자동 페이백\n\n경기지역화폐 HO 지급(최대 20%) ※ (성남ㆍ시흥) 건별 소비금액의 15% 페이백\n\n© 참여 점포에서 지역화폐로 2만원 이상 결제 시 지역화폐 페이백 즉시 지급\n(2) 1인당 1일 최대 2만원, 1인당 행사 기간 중 총 페이백 한도는 6만원\n\n  지급된 지역화폐는 2027. 1. 31. 까지 시용 가능(이후 소멸)\n\n 경상원 콜센터 1600-8001\n\n지역화폐\n\ny\n“1\n경기도 2871 ALB                 시흥-성남                        az                          ae gat"
+      },
+      "kchecker_verified": true,
+      "kchecker_report": "본문 대조 통과 (제목 고유 키워드 ['하반기', '살리기', '통큰'], 참여 행동 ['참여', '서명'], 경품 근거 구절: \"(골목형상점가)아크로상가,귀인동먹거리촌,동편마을,댕리단길,안양농수산물,석수본동,인덕원,덕천마을▸(골목상권)안양예술공원,석수,삼\", 대조 방식: refetch)"
+    }
+  ],
+  "confidence_score": 95,
+  "dedup_hash": "26932785fabd78a77f76a3f2d00fbac19c5cae17e58373429245b33621409164",
+  "event_data": {
+    "title": "2026년 하반기 경기 살리기 통큰 세일",
+    "org_name": "안양시",
+    "category": "문화·체험 축제",
+    "target_region": "경기도 안양시",
+    "target_age": [
+      "ALL"
+    ],
+    "period": {
+      "start": "2026-12-03",
+      "end": "2026-12-10",
+      "active_round": "공고문 기재 일정: 2026-12-03 ~ 2026-12-10",
+      "next_round": "",
+      "total_rounds": ""
+    },
+    "rewards": [
+      {
+        "item_name": "상품권",
+        "unit_price": 20000,
+        "winners_count": 1,
+        "evidence": "내용: 참여 상권 내 지역화폐 결제 시 자동 페이백(최대 20%) ▸ 경기지역화폐 앱을 통한 즉시 환급(지류상품권 환급 제외) ▸ 1인당 1일 최대 2만 원, 기간 중 1인당 최대 6만 원 ▸ 지급된 지역화폐는 2027. 1. 31.까지 사용 ▸ 환급 금액"
+      }
+    ],
+    "source_url": "https://www.anyang.go.kr/main/selectBbsNttView.do?key=261&bbsNo=63&nttNo=465243&searchCtgry=&searchKrwd=&pageIndex=1&integrDeptCode=",
+    "apply_url": "https://www.anyang.go.kr/main/selectBbsNttView.do?key=261&bbsNo=63&nttNo=465243&searchCtgry=&searchKrwd=&pageIndex=1&integrDeptCode=",
+    "poster_image_url": "https://www.anyang.go.kr/DATA/bbs/63/20261203040402587kwNLga.png",
+    "poster_candidates": [
+      "https://www.anyang.go.kr/DATA/bbs/63/20261203040402587kwNLga.png"
+    ],
+    "abuse_prevention_rule": "K-Gift Shield 1인 1회 원칙 및 부정 참여 방지 안심 검증 적용",
+    "announcement_info": "해당 지자체 누리집 공식 발표 및 모바일 개별 안내",
+    "poster_text": "Qe\n\nC®\n\n경기도시장상권진흥원                                                              마고 I\n\nGyeonggi-do Market Revitalization Agency                                                                                                             4  경기가\n\neo) ll 열리 Tl\n   [==\n\n=] Mis\nesi LE\n\n\"연말 장보기는 알뜰하게! 지역상권은 활기차게!\"\n경기지역화폐 결제 시 최대 20% 즉시 환급\n|기간\n경기지역화폐(맵, 카드로 결제 시 지역화폐 자동 페이백\n\n경기지역화폐 HO 지급(최대 20%) ※ (성남ㆍ시흥) 건별 소비금액의 15% 페이백\n\n© 참여 점포에서 지역화폐로 2만원 이상 결제 시 지역화폐 페이백 즉시 지급\n(2) 1인당 1일 최대 2만원, 1인당 행사 기간 중 총 페이백 한도는 6만원\n\n  지급된 지역화폐는 2027. 1. 31. 까지 시용 가능(이후 소멸)\n\n 경상원 콜센터 1600-8001\n\n지역화폐\n\ny\n“1\n경기도 2871 ALB                 시흥-성남                        az                          ae gat"
+  }
 }
